@@ -217,11 +217,11 @@ async function run() {
       });
 
       const mailOptions = {
-        from: '"DIM Dashboard" <no-reply@dim.com>',
+        from: '"ImplantConnect Dashboard" <no-reply@dim.com>',
         to: email,
-        subject: "Welcome to DIM Dashboard!",
+        subject: "Welcome to ImplantConnect Dashboard!",
         html: `
-      <h3>Welcome to DIM Dashboard!</h3>
+      <h3>Welcome to ImplantConnect Dashboard!</h3>
       <p>Hello ${name}!</p>
       <p>Your account has been successfully created.</p>
       <p>🔐 Temporary Password: <b>${tempPassword}</b></p>
@@ -596,7 +596,7 @@ async function run() {
     //   console.log("🏁 Multi-clinic sync finished");
     // });
 
-    cron.schedule("0 */3 * * *", async () => {
+    cron.schedule("*/30 * * * *", async () => {
       console.log("🔄 Multi-clinic sync started");
 
       const clinics = await db.collection("clinics").find().toArray();
