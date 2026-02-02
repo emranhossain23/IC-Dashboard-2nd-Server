@@ -20,8 +20,7 @@ const corsOptions = {
     "http://localhost:5174",
     "https://dental-implant-machine-5977.vercel.app",
     "https://dental-implant-machine-server-cgfs.vercel.app",
-
-    "https://dental-implant-machine.up.railway.app",
+    "https://ic-dashboard-2nd-client.up.railway.app",
   ],
   credentials: true,
   optionSuccessStatus: 200,
