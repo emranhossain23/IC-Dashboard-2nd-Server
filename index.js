@@ -1221,7 +1221,7 @@ async function run() {
           {
             $match: {
               clinicId: { $in: clinicIds },
-              lastStageChangeAt: { $gte: dateFrom, $lte: dateTo },
+              createdAt: { $gte: dateFrom, $lte: dateTo },
             },
           },
         ])
